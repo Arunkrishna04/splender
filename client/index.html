@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Splendor Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💎 Splendor Online</h1>
+    <div id="loginArea">
+      <input id="nameInput" type="text" placeholder="Enter your name" />
+      <input id="roomCodeInput" type="text" placeholder="Room Code (if joining)" />
+      <div class="buttons">
+        <button id="createBtn">Create Room</button>
+        <button id="joinBtn">Join Room</button>
+      </div>
+    </div>
+
+    <div id="roomArea" style="display:none;">
+      <h2>Room Code: <span id="roomCodeDisplay"></span></h2>
+      <h3>Players:</h3>
+      <ul id="playerList"></ul>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
